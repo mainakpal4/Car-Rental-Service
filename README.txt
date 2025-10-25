@@ -13,7 +13,7 @@ Admin login (sample):
 
 Notes:
 - Payment is manual: bank account details shown on booking page. Customer must pay and submit the transaction ID within 6 hours.
-- Images are placeholders (SVG). Replace `assets/images/*.svg` with real images if desired.
+- Images are placeholders (JPG). Replace `assets/images/*.jpg` with real images if desired.
 
 
 Website Link : http://carrentaldbmsproject.infinityfreeapp.com/
