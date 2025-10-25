@@ -8,9 +8,13 @@ How to run:
 5. Start Apache & MySQL and visit http://localhost/car_rental_project/index.php
 
 Admin login (sample):
- username: admin
- password: admin123
+ username: aiml
+ password: aiml
 
 Notes:
 - Payment is manual: bank account details shown on booking page. Customer must pay and submit the transaction ID within 6 hours.
 - Images are placeholders (SVG). Replace `assets/images/*.svg` with real images if desired.
+
+
+Website Link : http://carrentaldbmsproject.infinityfreeapp.com/
+
